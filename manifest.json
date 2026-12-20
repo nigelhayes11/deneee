@@ -3,70 +3,75 @@
   "version": "1.0.0",
   "scrapers": [
     {
-      "id": "appiah",
+      "id": "4khdhub",
       "name": "APPİAH",
-      "description": "MANU NUVİO Özel Kaynak",
-      "version": "1.0.0",
+      "description": "MANU NUVİO - 4K MKV",
+      "version": "1.0.3",
       "supportedTypes": ["movie", "tv"],
       "filename": "APPİAH.js",
       "enabled": true,
-      "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "formats": ["mkv"],
+      "contentLanguage": ["en"]
     },
     {
-      "id": "greenwood",
+      "id": "netmirror",
       "name": "GREENWOOD",
-      "description": "MANU NUVİO Özel Kaynak",
-      "version": "1.0.0",
+      "description": "MANU NUVİO - Katalog Akışı",
+      "version": "1.0.10",
       "supportedTypes": ["movie", "tv"],
       "filename": "GREENWOOD.js",
       "enabled": true,
-      "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "hasSettings": true,
+      "supportsExternalPlayer": false,
+      "contentLanguage": ["en"]
     },
     {
-      "id": "kante",
+      "id": "Cineby",
       "name": "KANTE",
-      "description": "MANU NUVİO Özel Kaynak",
-      "version": "1.0.0",
+      "description": "MANU NUVİO - 4K / 1080p Akış",
+      "version": "1.9.2",
       "supportedTypes": ["movie", "tv"],
       "filename": "KANTE.js",
       "enabled": true,
-      "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "hasSettings": true,
+      "formats": ["m3u8"],
+      "contentLanguage": ["ar", "en"]
     },
     {
-      "id": "lukaku",
+      "id": "uhdmovies",
       "name": "LUKAKU",
-      "description": "MANU NUVİO Özel Kaynak",
-      "version": "1.0.0",
+      "description": "MANU NUVİO - UHD 4K MKV",
+      "version": "1.2.1",
       "supportedTypes": ["movie", "tv"],
       "filename": "LUKAKU.js",
       "enabled": true,
-      "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "hasSettings": true,
+      "formats": ["mkv"],
+      "contentLanguage": ["en"]
     },
     {
-      "id": "osayi",
+      "id": "goated",
       "name": "OSAYİ",
-      "description": "MANU NUVİO Özel Kaynak",
+      "description": "MANU NUVİO - 4K Çoklu Dil",
       "version": "1.0.0",
       "supportedTypes": ["movie", "tv"],
       "filename": "OSAYİ.js",
       "enabled": true,
+      "hasSettings": true,
       "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "contentLanguage": ["en", "hi", "ru", "es"]
     },
     {
-      "id": "uche",
+      "id": "1shows",
       "name": "UCHE",
-      "description": "MANU NUVİO Özel Kaynak",
+      "description": "MANU NUVİO - 4K / 1080p MKV",
       "version": "1.0.0",
       "supportedTypes": ["movie", "tv"],
       "filename": "UCHE.js",
       "enabled": true,
+      "hasSettings": false,
       "formats": ["mkv", "mp4", "m3u8"],
-      "contentLanguage": ["tr", "en"]
+      "contentLanguage": ["en", "hi"]
     }
   ]
 }
