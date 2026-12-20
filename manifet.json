@@ -1,0 +1,36 @@
+{
+  "name": "Deneee Nuvio Eklentileri",
+  "version": "1.0.0",
+  "providers": [
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "4K, 1080p ve yüksek boyutlu film/dizi kaynakları",
+      "version": "1.0.0",
+      "supportedTypes": ["movie", "tv"],
+      "formats": ["4K", "1080p", "720p"],
+      "filename": "4khdhub.js",
+      "enabled": true
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4U",
+      "description": "HDHub4U film ve dizi kaynakları",
+      "version": "1.0.0",
+      "supportedTypes": ["movie", "tv"],
+      "formats": ["4K", "1080p", "720p"],
+      "filename": "hdhub4u.js",
+      "enabled": true
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "NetMirror hızlı yayın kaynakları",
+      "version": "1.0.0",
+      "supportedTypes": ["movie", "tv"],
+      "formats": ["1080p", "720p"],
+      "filename": "netmirror.js",
+      "enabled": true
+    }
+  ]
+}
